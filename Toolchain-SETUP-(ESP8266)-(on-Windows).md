@@ -52,6 +52,24 @@ d-----        02.03.2022     20:37                var
 ```
 ### (2) Download the xtensa elf gcc compiler for target platform ESP8266:
    * Download using the [link provided by espressif](https://docs.espressif.com/projects/esp8266-rtos-sdk/en/latest/get-started/windows-setup.html#download-the-toolchain-for-the-esp8266)
+      * Exract the directory `xtensa-lx106-elf` into `C:\msys32\`.
+      * `C:\msys32\xtensa-lx106-elf`should look like this:
+```
+PS C:\msys32\xtensa-lx106-elf> Get-ChildItem
+
+
+    Verzeichnis: C:\msys32\xtensa-lx106-elf
+
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+d-----        02.03.2022     22:12                bin
+d-----        02.03.2022     22:12                include
+d-----        02.03.2022     22:11                lib
+d-----        02.03.2022     22:12                libexec
+d-----        02.03.2022     22:12                share
+d-----        02.03.2022     22:12                xtensa-lx106-elf
+```
 
 
 ## Verify
