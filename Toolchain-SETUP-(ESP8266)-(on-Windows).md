@@ -70,6 +70,13 @@ d-----        02.03.2022     22:12                libexec
 d-----        02.03.2022     22:12                share
 d-----        02.03.2022     22:12                xtensa-lx106-elf
 ```
+### (3) Configure your msys32 bash shell:
+   * First of all start `C:\msys32\mingw32.exe`. This will create certain files under `C:\msys32\home\<your-user-name>\`.
+   * Edit `C:\msys32\home\<your-user-name>\.bash_profile` and add the following line at the end of the file:
+```
+export PATH=$PATH:/c/msys32/xtensa-lx106-elf/bin
+```
+   * Congratulations! Now msys32 shell will be able to find the xtensa compiler.
 
 
 ## Verify
