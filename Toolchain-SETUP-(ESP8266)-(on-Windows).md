@@ -77,6 +77,9 @@ d-----        02.03.2022     22:12                xtensa-lx106-elf
 export PATH=$PATH:/c/msys32/xtensa-lx106-elf/bin
 ```
    * Congratulations! Now msys32 shell will be able to find the xtensa compiler. Close the shell you just opened. Restart `C:\msys32\mingw32.exe` when you need the shell.
-
+### (4) Get esp8266-rtos-sdk
+The following steps are also explained by espressif [here](https://docs.espressif.com/projects/esp8266-rtos-sdk/en/latest/get-started/index.html#get-esp8266-rtos-sdk). You can use this comprehension:
+   * Run a msys32 bash shell again (start `C:\msys32\mingw32.exe`).
+   * Create a directory using `mkdir -p ~/esp`.
 
 ## Verify
