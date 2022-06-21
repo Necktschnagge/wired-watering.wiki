@@ -81,5 +81,6 @@ export PATH=$PATH:/c/msys32/xtensa-lx106-elf/bin
 The following steps are also explained by espressif [here](https://docs.espressif.com/projects/esp8266-rtos-sdk/en/latest/get-started/index.html#get-esp8266-rtos-sdk). You can use this comprehension:
    * Run a msys32 bash shell again (start `C:\msys32\mingw32.exe`).
    * Create a directory using `mkdir -p ~/esp`.
-
+   * Enter this directory using `cd ~/esp`.
+   *
 ## Verify
