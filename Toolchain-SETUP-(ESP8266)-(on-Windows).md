@@ -89,4 +89,7 @@ The following steps are also explained by espressif [here](https://docs.espressi
 variable:     IDF_PATH
    value:     C:\msys32\home\<your-user-name>\esp\ESP8266_RTOS_SDK
 ```
+### (6) Install the required python packages
+   * Before beginning, make sure you just started a fresh msys32 bash shell after updating environment variables.
+   * Install required python packages by running command `python -m pip install --user -r $IDF_PATH/requirements.txt`.
 ## Verify
