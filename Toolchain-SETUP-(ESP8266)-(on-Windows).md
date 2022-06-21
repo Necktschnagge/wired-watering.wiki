@@ -32,7 +32,6 @@ d-----        02.03.2022     20:23                opt
 d-----        19.05.2022     18:21                tmp
 d-----        02.03.2022     20:37                usr
 d-----        02.03.2022     20:37                var
-d-----        02.03.2022     22:12                xtensa-lx106-elf
 -a----        02.03.2022     20:09             82 autorebase.bat
 -a----        02.03.2022     20:09            645 autorebasebase1st.bat
 -a----        02.03.2022     20:09            915 components.xml
@@ -51,7 +50,8 @@ d-----        02.03.2022     22:12                xtensa-lx106-elf
 -a----        02.03.2022     20:09           6165 msys2_shell.cmd
 -a----        02.03.2022     20:09            362 network.xml
 ```
-
+* Download the xtensa elf gcc compiler for target platform ESP8266:
+   * Download using the [link provided by espressif](https://docs.espressif.com/projects/esp8266-rtos-sdk/en/latest/get-started/windows-setup.html#download-the-toolchain-for-the-esp8266)
 
 
 ## Verify
