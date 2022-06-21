@@ -83,4 +83,10 @@ The following steps are also explained by espressif [here](https://docs.espressi
    * Create a directory using `mkdir -p ~/esp`.
    * Enter this directory using `cd ~/esp`.
    * Use `git clone --recursive https://github.com/espressif/ESP8266_RTOS_SDK.git` to finally clone **ESP8266_RTOS_SDK** and all of its submodules.
+### (5) Set necessary environment variables:
+   * Set system-wide environment variable using Windows' control:
+```
+variable:     IDF_PATH
+   value:     C:\msys32\home\<your-user-name>\esp\ESP8266_RTOS_SDK
+```
 ## Verify
