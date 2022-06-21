@@ -2,9 +2,9 @@
 Make sure you have installed: _optional but recommended software is italic_
 * Git
 * _Sourcetree_
-* _Visual Studio Community Edition (only C/C++ components)_
 * CMake
-* 
+* _Visual Studio Community Edition (only C/C++ components)_
+* _Notepad++_
 
 ## Steps
 
