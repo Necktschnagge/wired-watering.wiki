@@ -76,7 +76,7 @@ d-----        02.03.2022     22:12                xtensa-lx106-elf
 ```
 export PATH=$PATH:/c/msys32/xtensa-lx106-elf/bin
 ```
-   * Congratulations! Now msys32 shell will be able to find the xtensa compiler.
+   * Congratulations! Now msys32 shell will be able to find the xtensa compiler. Close the shell you just opened. Restart `C:\msys32\mingw32.exe` when you need the shell.
 
 
 ## Verify
