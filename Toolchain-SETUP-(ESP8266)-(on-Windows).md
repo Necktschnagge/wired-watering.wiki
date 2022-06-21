@@ -82,5 +82,5 @@ The following steps are also explained by espressif [here](https://docs.espressi
    * Run a msys32 bash shell again (start `C:\msys32\mingw32.exe`).
    * Create a directory using `mkdir -p ~/esp`.
    * Enter this directory using `cd ~/esp`.
-   * Use `git clone --recursive https://github.com/espressif/ESP8266_RTOS_SDK.git` to finally clone **ESP8266_RTOS_SDK**.
+   * Use `git clone --recursive https://github.com/espressif/ESP8266_RTOS_SDK.git` to finally clone **ESP8266_RTOS_SDK** and all of its submodules.
 ## Verify
