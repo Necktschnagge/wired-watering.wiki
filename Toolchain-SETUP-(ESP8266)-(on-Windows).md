@@ -8,7 +8,7 @@ Make sure you have installed: _optional but recommended software is italic_
 
 ## Steps
 
-The steps are described [on the official website](https://docs.espressif.com/projects/esp8266-rtos-sdk/en/latest/get-started/index.html). You can use that verbosely described setup steps or use the following short comprehension:
+The steps are described [on the official website](https://docs.espressif.com/projects/esp8266-rtos-sdk/en/latest/get-started/index.html). You can use that verbosely described setup manual or use the following short comprehension:
 
 * Setup [MSYS2](https://msys2.github.io/) environment:
    * Download zip file provided by espressif (https://dl.espressif.com/dl/esp32_win32_msys2_environment_and_toolchain-20181001.zip). The link might change so check the [link on the website](https://docs.espressif.com/projects/esp8266-rtos-sdk/en/latest/get-started/windows-setup.html#toolchain-setup)!
