@@ -3,6 +3,7 @@ Make sure you have installed: _optional but recommended software is italic_
 * Git
 * _Sourcetree_
 * CMake
+* Python (2 or 3, both should work, this doc has been created when python 2.7.15 was used)
 * _Visual Studio Community Edition (only C/C++ components)_
 * _Notepad++_
 
