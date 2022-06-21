@@ -10,7 +10,7 @@ Make sure you have installed: _optional but recommended software is italic_
 
 The steps are described [on the official website](https://docs.espressif.com/projects/esp8266-rtos-sdk/en/latest/get-started/index.html). You can use that verbosely described setup manual or use the following short comprehension:
 
-* Setup [MSYS2](https://msys2.github.io/) environment:
+### (1) Setup [MSYS2](https://msys2.github.io/) environment:
    * Download zip file provided by espressif (https://dl.espressif.com/dl/esp32_win32_msys2_environment_and_toolchain-20181001.zip). The link might change so check the [link on the website](https://docs.espressif.com/projects/esp8266-rtos-sdk/en/latest/get-started/windows-setup.html#toolchain-setup)!
    * Unzip and copy to the recommended directory (Don't use another one!): `C:\msys32\`
       * Directory `C:\msys32\` should contain the following items when done. Extracting `53205` files may take a lot of time `~1h`:
@@ -50,7 +50,7 @@ d-----        02.03.2022     20:37                var
 -a----        02.03.2022     20:09           6165 msys2_shell.cmd
 -a----        02.03.2022     20:09            362 network.xml
 ```
-* Download the xtensa elf gcc compiler for target platform ESP8266:
+### (2) Download the xtensa elf gcc compiler for target platform ESP8266:
    * Download using the [link provided by espressif](https://docs.espressif.com/projects/esp8266-rtos-sdk/en/latest/get-started/windows-setup.html#download-the-toolchain-for-the-esp8266)
 
 
