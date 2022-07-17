@@ -1,0 +1,6 @@
+0. Merge (fast forward) maya-productive into maya-fallback if maya-productive is running properly to keep the old version!
+1. Create your branch `fix-maya-...` on top of branch maya-productive!
+2. Provide your changes using your own branch!
+3. Create a Pull request `fix-maya-...` --> `maya-productive`
+4. Merge Pull request created in (3) if all requirements are met.
+5. Immediately create a Pull request `maya-productive` --> `main` to apply your hot-fix to the working standard.
