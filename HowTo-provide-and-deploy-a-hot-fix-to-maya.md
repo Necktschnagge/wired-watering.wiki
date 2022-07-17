@@ -1,3 +1,5 @@
+### Steps for a hot fix:
+
 0. Merge (fast forward) maya-productive into maya-fallback if maya-productive is running properly to keep the old version!
 1. Create your branch `fix-maya-...` on top of branch maya-productive!
 2. Provide your changes using your own branch!
