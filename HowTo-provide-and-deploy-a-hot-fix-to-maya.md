@@ -11,4 +11,4 @@
 
 Note: `maya-productive` should never be commits ahead of `main`. The only case where this is allowed are required hot fixes. In this case `maya-productive` will possibly diverge from main, so any hot-fix has to become applied to `main` as soon as possible. Therefore we have (5).
 
-Under normal circumstances, `main` may be ahead of `maya-productive` whenever new features or fixes had been merged. It may be wise to delay merging `main` into `maya-productive` because of possible outtages on update failure. Generally `maya-productive`should become updated from `main` as soon as trouble shooting for update-deployment issues is no longer prevented by physical distances or anything similar.
+Under normal circumstances, `main` may be ahead of `maya-productive` whenever new features or fixes had been merged. It may be wise to delay merging `main` into `maya-productive` because of possible outtages on update failure. Generally `maya-productive`should become updated from `main` as soon as a successful trouble shooting for update-deployment issues is no longer prevented by physical distances or anything similar.
